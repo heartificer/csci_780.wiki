@@ -1,1 +1,3 @@
-This is the project proposal.
+Literature Review:
+
+Work performed by Constanza et al [1] provides insight into merging residential energy consumption data into a tool called FigureEnergy. While this visualization matches our problem and includes what-if analysis, it does not perform geographic visualizations. Further, the what-if analysis seems to be limited to removing activities from a residence, instead of replacing energy types consumed with other types. Research by Pierce et al [2] digs into the usage of energy in the home due to various activities, and provides a framework for discussing the various types of energy-changes, such as cutting, trimming, switching, upgrading, and shifting. The paper further discusses some of the decision making processes residential consumers go through, providing ideas for which what-if analyses may be useful in our visualization.
